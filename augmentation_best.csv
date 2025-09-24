@@ -1,0 +1,131 @@
+species_id,common_name,scientific_name,n_raw_images,best_policy,input_size,aug_multiplier,samples_after_aug,cv_mean_f1,val_auc,val_mAP50,latency_ms,seed,note
+sp102,Striped Drum 102,Cymatium xzkntq,72,LightContrast_CLAHE,448,6,432,0.92,0.952,0.946,18,4669,synthetic-demo
+sp008,Skipjack tuna,Katsuwonus pelamis,179,LightContrast_CLAHE,448,8,1432,0.919,0.96,0.94,18,2025,synthetic-demo
+sp010,Pacific halibut,Hippoglossus stenolepis,215,LightContrast_CLAHE,448,8,1720,0.919,0.963,0.924,18,1875,synthetic-demo
+sp106,Crimson Drum 106,Nereis regnvm,134,LightContrast_CLAHE,448,6,804,0.919,0.949,0.944,20,8275,synthetic-demo
+sp077,Azure Wrasse 77,Halichoeres amizzo,133,Equalize_Unsharp,512,8,1064,0.919,0.963,0.881,23,7673,synthetic-demo
+sp127,Striped Skate 127,Marinus cuneof,140,Equalize_Unsharp,512,6,840,0.919,0.959,0.93,24,6408,synthetic-demo
+sp005,Antarctic toothfish,Dissostichus mawsoni,73,LightContrast_CLAHE,448,8,584,0.916,0.953,0.881,20,6685,synthetic-demo
+sp126,Dusky Wrasse 126,Lutjanus etrams,183,LightContrast_CLAHE,448,6,1098,0.912,0.965,0.882,19,2017,synthetic-demo
+sp029,Blue marlin,Makaira nigricans,141,Equalize_Unsharp,512,4,564,0.912,0.957,0.918,21,4992,synthetic-demo
+sp084,Golden Drum 84,Thalassa vujoky,185,LightContrast_CLAHE,448,4,740,0.91,0.942,0.931,18,3469,synthetic-demo
+sp079,Silver Snapper 79,Pagrus xrbxkb,174,LightContrast_CLAHE,448,8,1392,0.91,0.968,0.95,20,8363,synthetic-demo
+sp040,Silver carp,Hypophthalmichthys molitrix,180,Equalize_Unsharp,512,4,720,0.909,0.949,0.861,22,1818,synthetic-demo
+sp001,Atlantic cod,Gadus morhua,67,LightContrast_CLAHE,448,8,536,0.908,0.945,0.891,21,1877,synthetic-demo
+sp096,Deep Parrotfish 96,Thalassa zzfnaf,146,LightContrast_CLAHE,448,6,876,0.906,0.961,0.875,19,9397,synthetic-demo
+sp055,Deep Butterflyfish 55,Thalassa hxrrix,206,LightContrast_CLAHE,448,6,1236,0.906,0.941,0.873,21,3184,synthetic-demo
+sp052,Indigo Drum 52,Nereis uwrhvk,193,Equalize_Unsharp,512,8,1544,0.905,0.954,0.923,21,3219,synthetic-demo
+sp043,Silver Parrotfish 43,Scomber targwu,206,LightContrast_CLAHE,448,6,1236,0.904,0.954,0.91,18,2833,synthetic-demo
+sp058,Striped Grouper 58,Halichoeres mtoqir,102,LightContrast_CLAHE,448,8,816,0.904,0.959,0.908,18,9828,synthetic-demo
+sp060,Crimson Grouper 60,Nereis nfoaxx,162,Equalize_Unsharp,512,4,648,0.904,0.949,0.878,21,3768,synthetic-demo
+sp059,Azure Skate 59,Pelagia vryiyu,204,Equalize_Unsharp,512,4,816,0.903,0.952,0.879,24,2872,synthetic-demo
+sp007,Bigeye tuna,Thunnus obesus,233,Equalize_Unsharp,512,8,1864,0.902,0.941,0.891,22,2154,synthetic-demo
+sp073,Speckled Grouper 73,Marinus mxkzdh,102,Equalize_Unsharp,512,4,408,0.902,0.952,0.866,23,841,synthetic-demo
+sp085,Coral Snapper 85,Lutjanus tsdcrg,238,Equalize_Unsharp,512,4,952,0.9,0.945,0.891,22,4529,synthetic-demo
+sp103,Coral Drum 103,Pagrus gibwna,168,Equalize_Unsharp,512,8,1344,0.9,0.949,0.894,22,5911,synthetic-demo
+sp034,Hilsa shad,Tenualosa ilisha,177,GaussianNoise_Sharpen,448,6,1062,0.899,0.956,0.928,19,1530,synthetic-demo
+sp119,Golden Croaker 119,Pelagia wjhikk,239,GaussianNoise_Sharpen,448,6,1434,0.899,0.931,0.858,21,6720,synthetic-demo
+sp071,Indigo Parrotfish 71,Lutjanus zngddv,148,Equalize_Unsharp,512,6,888,0.898,0.945,0.933,19,2385,synthetic-demo
+sp046,Coral Grouper 46,Halichoeres dlltiz,167,Rotate10_FlipH,512,6,1002,0.898,0.939,0.937,23,2347,synthetic-demo
+sp107,Speckled Ray 107,Thalassa tsjmra,174,GaussianNoise_Sharpen,448,8,1392,0.897,0.93,0.853,19,8315,synthetic-demo
+sp121,Silver Grouper 121,Halichoeres nkronb,71,GridDistort,512,6,426,0.897,0.941,0.926,19,649,synthetic-demo
+sp056,Striped Drum 56,Pagrus mlheqp,110,Equalize_Unsharp,512,4,440,0.897,0.95,0.868,20,702,synthetic-demo
+sp069,Coral Ray 69,Marinus hcbkcq,62,GridDistort,512,4,248,0.897,0.946,0.936,20,7217,synthetic-demo
+sp093,Dusky Wrasse 93,Scomber blsren,131,GaussianNoise_Sharpen,448,6,786,0.896,0.939,0.892,19,2026,synthetic-demo
+sp051,Speckled Grouper 51,Pagrus ufrxhf,222,Rotate10_FlipH,512,8,1776,0.896,0.945,0.932,21,5282,synthetic-demo
+sp080,Azure Whiting 80,Lutjanus qqfbqc,150,Cutout_Jitter,512,4,600,0.896,0.956,0.916,21,8575,synthetic-demo
+sp020,Chinook salmon,Oncorhynchus tshawytscha,133,GridDistort,512,8,1064,0.896,0.943,0.917,22,437,synthetic-demo
+sp111,Coral Parrotfish 111,Nereis hzgeab,149,Cutout_Jitter,512,6,894,0.896,0.947,0.87,22,5598,synthetic-demo
+sp065,Spotted Wrasse 65,Thalassa vprfiq,63,LightContrast_CLAHE,448,6,378,0.895,0.926,0.914,18,2976,synthetic-demo
+sp019,Coho salmon,Oncorhynchus kisutch,67,GaussianNoise_Sharpen,448,6,402,0.895,0.929,0.878,20,3961,synthetic-demo
+sp117,Emerald Flatfish 117,Lutjanus fxpoiy,110,MixUp_0.2,448,8,880,0.895,0.955,0.896,21,9403,synthetic-demo
+sp070,Silver Butterflyfish 70,Lutjanus grexss,88,Rotate10_FlipH,512,8,704,0.895,0.928,0.873,23,1443,synthetic-demo
+sp105,Crimson Skate 105,Pelagia xjqjvn,93,GridDistort,512,4,372,0.894,0.948,0.899,22,9216,synthetic-demo
+sp016,Atlantic mackerel,Scomber scombrus,222,Rotate10_FlipH,512,8,1776,0.894,0.939,0.889,23,4370,synthetic-demo
+sp030,Dusky grouper,Epinephelus marginatus,134,Rotate10_FlipH,512,4,536,0.893,0.933,0.914,19,4240,synthetic-demo
+sp004,Blacktip reef shark,Carcharhinus melanopterus,75,GridDistort,512,8,600,0.893,0.936,0.89,23,8890,synthetic-demo
+sp114,Azure Grouper 114,Halichoeres hfzwqo,211,Rotate10_FlipH,512,6,1266,0.892,0.94,0.88,19,692,synthetic-demo
+sp022,Gilt-head bream,Sparus aurata,148,Cutout_Jitter,512,6,888,0.892,0.952,0.856,22,7823,synthetic-demo
+sp054,Striped Ray 54,Cymatium gupmuo,231,MixUp_0.2,448,4,924,0.891,0.921,0.919,18,83,synthetic-demo
+sp099,Crimson Butterflyfish 99,Aqua havgmk,224,Rotate10_FlipH,512,8,1792,0.891,0.926,0.892,18,7130,synthetic-demo
+sp013,Wahoo,Acanthocybium solandri,69,Cutout_Jitter,512,8,552,0.891,0.934,0.914,22,1382,synthetic-demo
+sp041,Speckled Grouper 41,Marinus xihhex,117,Equalize_Unsharp,512,8,936,0.891,0.932,0.916,23,3696,synthetic-demo
+sp021,Sockeye salmon,Oncorhynchus nerka,118,MixUp_0.2,448,8,944,0.89,0.944,0.866,18,1295,synthetic-demo
+sp037,Milkfish,Chanos chanos,232,GaussianNoise_Sharpen,448,6,1392,0.89,0.922,0.882,19,5363,synthetic-demo
+sp083,Striped Flatfish 83,Cymatium igvwkh,126,LightContrast_CLAHE,448,6,756,0.89,0.939,0.924,21,2484,synthetic-demo
+sp081,Deep Grouper 81,Pagrus cvhmds,93,GridDistort,512,6,558,0.89,0.933,0.923,22,4430,synthetic-demo
+sp075,Silver Grouper 75,Lutjanus zrdbur,194,LightContrast_CLAHE,448,6,1164,0.889,0.928,0.856,18,1933,synthetic-demo
+sp032,Threadfin bream,Nemipterus japonicus,232,GaussianNoise_Sharpen,448,8,1856,0.889,0.934,0.857,19,8282,synthetic-demo
+sp072,Emerald Angelfish 72,Halichoeres noxbvu,215,Cutout_Jitter,512,4,860,0.889,0.926,0.899,19,1084,synthetic-demo
+sp082,Silver Whiting 82,Pagrus btcnvs,232,Cutout_Jitter,512,8,1856,0.889,0.938,0.903,19,2129,synthetic-demo
+sp094,Deep Snapper 94,Nereis lzblgv,237,Cutout_Jitter,512,6,1422,0.889,0.949,0.885,19,1771,synthetic-demo
+sp047,Azure Ray 47,Lutjanus rdmcrj,100,GaussianNoise_Sharpen,448,6,600,0.889,0.932,0.885,20,2193,synthetic-demo
+sp125,Emerald Croaker 125,Marinus mkvvzm,169,Cutout_Jitter,512,8,1352,0.889,0.942,0.862,21,7786,synthetic-demo
+sp024,Common sole,Solea solea,88,Elastic_Affine,512,8,704,0.888,0.926,0.854,19,6888,synthetic-demo
+sp101,Crimson Snapper 101,Pelagia ifsibd,140,MixUp_0.2,448,4,560,0.888,0.948,0.92,21,3464,synthetic-demo
+sp063,Azure Whiting 63,Cymatium padlzj,80,Cutout_Jitter,512,4,320,0.887,0.938,0.844,19,1566,synthetic-demo
+sp110,Dusky Wrasse 110,Pelagia jqvutk,106,RandAugment_9_0.5,512,8,848,0.887,0.944,0.842,19,9602,synthetic-demo
+sp026,Pollock,Pollachius virens,112,GridDistort,512,6,672,0.886,0.933,0.873,19,3769,synthetic-demo
+sp025,Haddock,Melanogrammus aeglefinus,148,LightContrast_CLAHE,448,8,1184,0.885,0.921,0.844,18,798,synthetic-demo
+sp074,Silver Parrotfish 74,Scomber oenfio,115,MixUp_0.2,448,6,690,0.885,0.945,0.861,20,4255,synthetic-demo
+sp035,Rohu,Labeo rohita,157,Rotate10_FlipH,512,6,942,0.885,0.919,0.913,21,8952,synthetic-demo
+sp129,Emerald Butterflyfish 129,Halichoeres icpaxr,163,LightContrast_CLAHE,448,4,652,0.885,0.94,0.894,21,1923,synthetic-demo
+sp115,Azure Flatfish 115,Aqua doezov,112,Equalize_Unsharp,512,4,448,0.885,0.919,0.918,23,8726,synthetic-demo
+sp116,Spotted Flatfish 116,Pagrus kyotxq,185,MixUp_0.2,448,4,740,0.884,0.917,0.84,17,5469,synthetic-demo
+sp100,Golden Grouper 100,Nereis luqmvr,93,MixUp_0.2,448,6,558,0.884,0.922,0.913,20,8471,synthetic-demo
+sp028,Yellowtail amberjack,Seriola lalandi,81,Cutout_Jitter,512,6,486,0.884,0.923,0.885,21,8857,synthetic-demo
+sp112,Silver Croaker 112,Pagrus yconus,109,Equalize_Unsharp,512,6,654,0.884,0.927,0.895,22,7087,synthetic-demo
+sp087,Indigo Flatfish 87,Nereis tzuqav,206,Equalize_Unsharp,512,6,1236,0.881,0.938,0.861,19,4421,synthetic-demo
+sp120,Spotted Grouper 120,Thalassa ehmwew,103,GaussianNoise_Sharpen,448,4,412,0.88,0.916,0.831,17,5524,synthetic-demo
+sp108,Golden Butterflyfish 108,Aqua nzstuk,165,Elastic_Affine,512,4,660,0.88,0.939,0.884,21,6056,synthetic-demo
+sp038,Tilapia,Oreochromis niloticus,131,Equalize_Unsharp,512,8,1048,0.879,0.934,0.857,22,661,synthetic-demo
+sp006,Yellowfin tuna,Thunnus albacares,229,LightContrast_CLAHE,448,8,1832,0.878,0.935,0.829,18,2530,synthetic-demo
+sp089,Deep Butterflyfish 89,Nereis tgwkgv,211,MixUp_0.2,448,6,1266,0.878,0.912,0.878,18,3611,synthetic-demo
+sp095,Silver Skate 95,Pelagia lyrntx,228,GridDistort,512,6,1368,0.878,0.916,0.891,21,6189,synthetic-demo
+sp045,Deep Ray 45,Halichoeres kiegyk,132,GaussianNoise_Sharpen,448,6,792,0.877,0.933,0.868,18,8531,synthetic-demo
+sp036,Catla,Catla catla,133,Equalize_Unsharp,512,6,798,0.877,0.912,0.838,23,1935,synthetic-demo
+sp011,Swordfish,Xiphias gladius,219,LightContrast_CLAHE,448,8,1752,0.876,0.917,0.842,18,6567,synthetic-demo
+sp050,Crimson Wrasse 50,Cymatium lgviwv,117,Cutout_Jitter,512,6,702,0.876,0.923,0.885,21,5954,synthetic-demo
+sp062,Striped Parrotfish 62,Thalassa lyfryq,175,GridDistort,512,4,700,0.876,0.917,0.852,21,2746,synthetic-demo
+sp067,Golden Drum 67,Cymatium oqodhh,68,GridDistort,512,6,408,0.874,0.909,0.84,20,2592,synthetic-demo
+sp064,Silver Snapper 64,Aqua sccxpc,223,GaussianNoise_Sharpen,448,8,1784,0.874,0.917,0.847,21,6386,synthetic-demo
+sp048,Speckled Whiting 48,Cymatium sgwcbv,112,MixUp_0.2,448,6,672,0.873,0.906,0.897,18,6558,synthetic-demo
+sp057,Coral Snapper 57,Pelagia eufzvn,153,Rotate10_FlipH,512,4,612,0.873,0.925,0.897,23,7360,synthetic-demo
+sp076,Azure Grouper 76,Aqua fnppgm,150,GridDistort,512,8,1200,0.872,0.912,0.902,18,5120,synthetic-demo
+sp023,European seabass,Dicentrarchus labrax,88,MixUp_0.2,448,4,352,0.872,0.905,0.862,20,9244,synthetic-demo
+sp012,Mahi-mahi,Coryphaena hippurus,78,Elastic_Affine,512,4,312,0.872,0.924,0.896,23,1685,synthetic-demo
+sp066,Striped Drum 66,Aqua ryxwgw,220,Equalize_Unsharp,512,6,1320,0.871,0.923,0.9,22,3913,synthetic-demo
+sp078,Golden Drum 78,Scomber vwpegj,184,LightContrast_CLAHE,448,4,736,0.871,0.905,0.83,22,5340,synthetic-demo
+sp109,Indigo Croaker 109,Lutjanus vgqpzz,146,Cutout_Jitter,512,8,1168,0.871,0.922,0.872,22,5061,synthetic-demo
+sp086,Spotted Butterflyfish 86,Thalassa lchljf,73,GridDistort,512,4,292,0.87,0.906,0.862,20,7015,synthetic-demo
+sp049,Silver Butterflyfish 49,Pelagia hdmiou,176,Cutout_Jitter,512,6,1056,0.87,0.926,0.885,23,7998,synthetic-demo
+sp124,Dusky Ray 124,Scomber zthphi,210,LightContrast_CLAHE,448,4,840,0.869,0.899,0.834,20,1145,synthetic-demo
+sp123,Emerald Croaker 123,Marinus ljymnr,203,Elastic_Affine,512,8,1624,0.869,0.906,0.822,23,463,synthetic-demo
+sp014,Atlantic herring,Clupea harengus,92,MixUp_0.2,448,8,736,0.867,0.906,0.886,18,2415,synthetic-demo
+sp088,Spotted Butterflyfish 88,Pelagia eiddxr,104,Elastic_Affine,512,4,416,0.867,0.899,0.898,20,1792,synthetic-demo
+sp018,Pink salmon,Oncorhynchus gorbuscha,239,Rotate10_FlipH,512,4,956,0.866,0.904,0.873,21,4962,synthetic-demo
+sp015,European anchovy,Engraulis encrasicolus,171,RandAugment_9_0.5,512,6,1026,0.865,0.914,0.886,19,7741,synthetic-demo
+sp098,Deep Ray 98,Pelagia mbphgo,74,RandAugment_9_0.5,512,8,592,0.865,0.915,0.9,21,3927,synthetic-demo
+sp097,Dusky Angelfish 97,Halichoeres zvxzhi,165,Elastic_Affine,512,4,660,0.864,0.92,0.85,23,3868,synthetic-demo
+sp090,Speckled Butterflyfish 90,Scomber pibcun,174,LightContrast_CLAHE,448,4,696,0.863,0.895,0.889,21,8386,synthetic-demo
+sp017,Sardine,Sardina pilchardus,169,Equalize_Unsharp,512,6,1014,0.862,0.903,0.862,20,7312,synthetic-demo
+sp068,Coral Angelfish 68,Marinus srhsha,155,LightContrast_CLAHE,448,4,620,0.861,0.905,0.897,18,4661,synthetic-demo
+sp130,Azure Angelfish 130,Aqua ucyuby,125,Cutout_Jitter,512,8,1000,0.861,0.9,0.882,20,4056,synthetic-demo
+sp128,Azure Butterflyfish 128,Halichoeres kgokky,113,LightContrast_CLAHE,448,4,452,0.859,0.893,0.895,20,923,synthetic-demo
+sp042,Coral Skate 42,Scomber csnbac,240,Elastic_Affine,512,4,960,0.859,0.901,0.853,22,8915,synthetic-demo
+sp092,Dusky Croaker 92,Scomber wnradc,155,Equalize_Unsharp,512,4,620,0.858,0.89,0.877,22,3218,synthetic-demo
+sp113,Silver Ray 113,Halichoeres pmheuw,117,GridDistort,512,8,936,0.855,0.911,0.861,20,426,synthetic-demo
+sp027,Lingcod,Ophiodon elongatus,125,Rotate10_FlipH,512,4,500,0.855,0.887,0.891,21,3701,synthetic-demo
+sp003,Arctic char,Salvelinus alpinus,238,GaussianNoise_Sharpen,448,8,1904,0.851,0.892,0.882,19,7026,synthetic-demo
+sp009,Bluefin tuna,Thunnus thynnus,225,Cutout_Jitter,512,4,900,0.85,0.904,0.854,20,2130,synthetic-demo
+sp091,Golden Snapper 91,Marinus kyeuif,137,Equalize_Unsharp,512,4,548,0.849,0.881,0.825,22,8420,synthetic-demo
+sp033,Indian mackerel,Rastrelliger kanagurta,136,Equalize_Unsharp,512,8,1088,0.847,0.881,0.826,20,6435,synthetic-demo
+sp044,Dusky Flatfish 44,Halichoeres hosiza,236,GaussianNoise_Sharpen,448,4,944,0.847,0.903,0.871,20,1076,synthetic-demo
+sp002,Barramundi,Lates calcarifer,175,Cutout_Jitter,512,4,700,0.847,0.898,0.855,21,1525,synthetic-demo
+sp053,Azure Parrotfish 53,Marinus zkmicg,99,Equalize_Unsharp,512,8,792,0.847,0.904,0.882,21,4634,synthetic-demo
+sp039,Common carp,Cyprinus carpio,91,LightContrast_CLAHE,448,4,364,0.842,0.889,0.815,22,1057,synthetic-demo
+sp122,Silver Drum 122,Halichoeres ysways,144,Rotate10_FlipH,512,4,576,0.842,0.894,0.865,22,6250,synthetic-demo
+sp118,Silver Skate 118,Nereis yyqpuh,160,LightContrast_CLAHE,448,8,1280,0.837,0.872,0.847,18,9886,synthetic-demo
+sp031,Red snapper,Lutjanus campechanus,66,Cutout_Jitter,512,4,264,0.829,0.864,0.868,20,9043,synthetic-demo
+sp104,Spotted Flatfish 104,Aqua lncvkt,108,Cutout_Jitter,512,8,864,0.819,0.87,0.857,23,9481,synthetic-demo
+sp061,Golden Flatfish 61,Thalassa qdujuq,234,Cutout_Jitter,512,6,1404,0.817,0.861,0.855,23,8042,synthetic-demo

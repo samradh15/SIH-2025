@@ -1,0 +1,4 @@
+[
+    { "id":"sst-daily-4km", "title":"SST (Daily, 4km)", "format":"NetCDF/CF", "thumb":"/images/sst.jpg" },
+    { "id":"occ-2015-2025", "title":"Species Occurrences 2015-2025", "format":"DwC CSV", "thumb":"/images/occ.jpg" }
+  ]

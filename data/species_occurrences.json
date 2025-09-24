@@ -1,0 +1,4 @@
+[
+    {"id":"o1","taxon":"Thunnus albacares","lat":9.9,"lon":75.3,"date":"2024-11-16","abundance":12,"region":"kerala"},
+    {"id":"o2","taxon":"Katsuwonus pelamis","lat":10.2,"lon":75.9,"date":"2025-01-08","abundance":7,"region":"kerala"}
+  ]
