@@ -19,6 +19,15 @@ const IconDash = (
   </svg>
 );
 
+const IconCompare = (
+  <svg width="18" height="18" viewBox="0 0 24 24" className="shrink-0">
+    <path d="M4 7h8M8 3l-4 4 4 4" stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M20 17h-8M16 21l4-4-4-4" stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round" opacity="0.9"/>
+    <rect x="3" y="12" width="6" height="6" rx="1.2" fill="currentColor" opacity="0.18"/>
+    <rect x="15" y="6" width="6" height="6" rx="1.2" fill="currentColor" opacity="0.18"/>
+  </svg>
+);
+
 const IconOcean = (
   <svg width="18" height="18" viewBox="0 0 24 24" className="shrink-0">
     <path d="M2 12c2-1 4-1 6 0s4 1 6 0 4-1 6 0v7H2z" fill="currentColor" opacity="0.7" />
@@ -65,6 +74,7 @@ export default function Sidebar() {
   const nav = useMemo<NavItem[]>(
     () => [
       { label: "Dashboard",         href: "/dashboard",    icon: IconDash },
+      { label: "Compare",           href: "/compare",      icon: IconCompare }, // ⟵ NEW
       { label: "Oceanography",      href: "/oceanography", icon: IconOcean },
       { label: "Taxonomy",          href: "/taxonomy",     icon: IconTax },
       { label: "Morphology",        href: "/morphology",   icon: IconMorph },
